@@ -76,6 +76,8 @@
 
 | 🔹 | Repository | Commit | Date |
 |:--:|:-----------|:-------|:----:|
+| 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Ignore crash logs and caches; untrack them` | Nov 29 |
+| 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Initial commit` | Nov 29 |
 | 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: make site fully dynamic from Firestore, generic adm...` | Nov 11 |
 | 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `fix: smooth jitter-free mobile tab switching and scroll f...` | Oct 25 |
 | 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `fix: synchronize mobile app bar with header options and f...` | Oct 25 |
@@ -84,8 +86,6 @@
 | 🔨 | [true-surround](https://github.com/mukeshjena/true-surround) | `True Surround 2.0.0: first public open-source release` | Nov 11 |
 | 🔨 | [mukesh-portfolio](https://github.com/mukeshjena/mukesh-portfolio) | `feat: add LinkedIn automation tool privacy policy page` | Oct 29 |
 | 🔨 | [mukesh-portfolio](https://github.com/mukeshjena/mukesh-portfolio) | `resume updated` | Oct 28 |
-| 🔨 | [mukesh-portfolio](https://github.com/mukeshjena/mukesh-portfolio) | `feat(theme): elevate dual light and dark modes with luxur...` | Sep 2 |
-| 🔨 | [mukesh-portfolio](https://github.com/mukeshjena/mukesh-portfolio) | `feat(ui): complete minimalist luxury redesign with shadow...` | Sep 2 |
 <!--RECENT_ACTIVITY:end-->
 
 </div>
