@@ -76,16 +76,16 @@
 
 | 🔹 | Repository | Commit | Date |
 |:--:|:-----------|:-------|:----:|
+| 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Fix build and SignalR routing, regenerate migrations, add...` | Dec 22 |
+| 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Complete NovaMart project` | Dec 22 |
+| 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Phase 2: SQL Server, EF Core, ADO.NET` | Dec 21 |
+| 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `feat(catalog): clean architecture API with CQRS and all H...` | Dec 21 |
+| 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `chore: scaffold solution with clean architecture projects` | Dec 21 |
 | 🔨 | [Lynx](https://github.com/mukeshjena/Lynx) | `Initial commit: Lynx v0.1.0` | Dec 19 |
 | 🔨 | [NyxAI](https://github.com/mukeshjena/NyxAI) | `Initial commit: NyxAI v0.1.0` | Dec 19 |
 | 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Ignore crash logs and caches; untrack them` | Nov 29 |
 | 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Initial commit` | Nov 29 |
 | 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: make site fully dynamic from Firestore, generic adm...` | Nov 11 |
-| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `fix: smooth jitter-free mobile tab switching and scroll f...` | Oct 25 |
-| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `fix: synchronize mobile app bar with header options and f...` | Oct 25 |
-| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: align FinOps cost chart colors with site semantic t...` | Sep 18 |
-| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: remove architecture from nav, rename skills and edu...` | Sep 18 |
-| 🔨 | [true-surround](https://github.com/mukeshjena/true-surround) | `True Surround 2.0.0: first public open-source release` | Nov 11 |
 <!--RECENT_ACTIVITY:end-->
 
 </div>
