@@ -76,6 +76,7 @@
 
 | 🔹 | Repository | Commit | Date |
 |:--:|:-----------|:-------|:----:|
+| 🔨 | [true-surround](https://github.com/mukeshjena/true-surround) | `True Surround 2.0.0: first public open-source release` | Nov 11 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Fix build and SignalR routing, regenerate migrations, add...` | Dec 22 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Complete NovaMart project` | Dec 22 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Phase 2: SQL Server, EF Core, ADO.NET` | Dec 21 |
@@ -85,7 +86,6 @@
 | 🔨 | [NyxAI](https://github.com/mukeshjena/NyxAI) | `Initial commit: NyxAI v0.1.0` | Dec 19 |
 | 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Ignore crash logs and caches; untrack them` | Nov 29 |
 | 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Initial commit` | Nov 29 |
-| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: make site fully dynamic from Firestore, generic adm...` | Nov 11 |
 <!--RECENT_ACTIVITY:end-->
 
 </div>
