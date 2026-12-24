@@ -36,7 +36,7 @@
 
 <p align="center"><i>Full-stack developer shipping enterprise-grade backends and modern front-ends.<br/>
 <!--STATS:start-->
-<i>43 public repos • 3 total stars • 1 followers</i>
+<i>42 public repos • 3 total stars • 1 followers</i>
 <!--STATS:end-->
 </i></p>
 
