@@ -83,9 +83,9 @@
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `feat(catalog): clean architecture API with CQRS and all H...` | Dec 21 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `chore: scaffold solution with clean architecture projects` | Dec 21 |
 | 🔨 | [Lynx](https://github.com/mukeshjena/Lynx) | `Initial commit: Lynx v0.1.0` | Dec 19 |
-| 🔨 | [NyxAI](https://github.com/mukeshjena/NyxAI) | `Merge pull request #2 from mukeshjena/feature/pilot` | Dec 23 |
-| 🔨 | [NyxAI](https://github.com/mukeshjena/NyxAI) | `feat: Pilot, sessions in projects, questions from the mod...` | Dec 23 |
-| 🔨 | [NyxAI](https://github.com/mukeshjena/NyxAI) | `Merge pull request #1 from mukeshjena/feature/perfect-pass` | Dec 23 |
+| 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Ignore crash logs and caches; untrack them` | Nov 29 |
+| 🔨 | [BodyScanDemo](https://github.com/mukeshjena/BodyScanDemo) | `Initial commit` | Nov 29 |
+| 🔨 | [sachin-shakya-portfolio](https://github.com/mukeshjena/sachin-shakya-portfolio) | `feat: make site fully dynamic from Firestore, generic adm...` | Nov 11 |
 <!--RECENT_ACTIVITY:end-->
 
 </div>
