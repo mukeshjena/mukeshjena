@@ -76,11 +76,11 @@
 
 | 🔹 | Repository | Commit | Date |
 |:--:|:-----------|:-------|:----:|
+| 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `feat: one place for every question, and permissions on th...` | Dec 26 |
+| 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `feat: Aureo 1.3.0, talk with Flora in both directions (#11)` | Dec 26 |
 | 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `fix: Hey Flora hears the request, Swift asks for files (#10)` | Dec 26 |
 | 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `fix: Aureo 1.2.1 asks for no notification access (#9)` | Dec 26 |
 | 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `feat: Aureo 1.2.0, better in every area (#8)` | Dec 26 |
-| 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `feat: Swift builds with any stack, REA, and Stop for back...` | Dec 26 |
-| 🔨 | [Aureo](https://github.com/mukeshjena/Aureo) | `docs: a tour of the app at the top of the README` | Dec 25 |
 | 🔨 | [true-surround](https://github.com/mukeshjena/true-surround) | `True Surround 2.0.0: first public open-source release` | Nov 11 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Fix build and SignalR routing, regenerate migrations, add...` | Dec 22 |
 | 🔨 | [NovaMart](https://github.com/mukeshjena/NovaMart) | `Complete NovaMart project` | Dec 22 |
